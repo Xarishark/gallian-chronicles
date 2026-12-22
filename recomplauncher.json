@@ -108,7 +108,11 @@
     {
       "id": "vc3",
       "format": "ini",
-      "file": "{install}/vc3-data/settings.ini"
+      "file": [
+        {
+          "path": "{install}/vc3-data/settings.ini"
+        }
+      ]
     }
   ],
   "groups": [
