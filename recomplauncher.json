@@ -3,6 +3,7 @@
   "format": 1,
   "name": "Gallian Chronicles",
   "repo": "amritadyne/gallian-chronicles",
+  "handles_discord_presence": true,
   "inputs": [
     {
       "id": "vc2",
